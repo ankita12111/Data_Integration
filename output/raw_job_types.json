@@ -1,0 +1,457 @@
+[
+  {
+    "jobtypeCode": "",
+    "jobtypeDescription": "- Blank -",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/CLIE",
+    "jobtypeDescription": "Claims - Claims Initial Evaluation",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/CLNO",
+    "jobtypeDescription": "Claims - Claims Notification",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/CLOM",
+    "jobtypeDescription": "Claims - Claims Ongoing Claim Management",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COEN",
+    "jobtypeDescription": "Corporates Additional Enhanced",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COEX",
+    "jobtypeDescription": "Corporates Additional Execution ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COOS",
+    "jobtypeDescription": "Corporates Additional services (OOS)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COCS",
+    "jobtypeDescription": "Corporates Core Broking Service (CBS)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COEM",
+    "jobtypeDescription": "Corporates Expert Insurance Management",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COHV",
+    "jobtypeDescription": "Corporates Healthcheck Conversion",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COHC",
+    "jobtypeDescription": "Corporates Healthchecks",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COOT",
+    "jobtypeDescription": "Corporates Other Sales",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/CORE",
+    "jobtypeDescription": "Corporates Recharged Costs",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COTO",
+    "jobtypeDescription": "Corporates Technology (Other)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COTP",
+    "jobtypeDescription": "Corporates Technology Portfolio ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COTR",
+    "jobtypeDescription": "Corporates Transaction Support (CBS TRI)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COTD",
+    "jobtypeDescription": "Corporates Transaction Support (IDD)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/COWI",
+    "jobtypeDescription": "Corporates Transaction Support (W&I)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIEN",
+    "jobtypeDescription": "Financial Institutions Add'l Enhanced ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIEX",
+    "jobtypeDescription": "Financial Institutions Add'l Execution ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FICS",
+    "jobtypeDescription": "Financial Institutions Core Broking ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIEM",
+    "jobtypeDescription": "Financial Institutions EIM",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIHV",
+    "jobtypeDescription": "Financial Institutions H/C Conversion",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIHC",
+    "jobtypeDescription": "Financial Institutions Healthchecks",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIOS",
+    "jobtypeDescription": "Financial Institutions OOS",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIOT",
+    "jobtypeDescription": "Financial Institutions Other Sales",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIRE",
+    "jobtypeDescription": "Financial Institutions Recharged Costs",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FITO",
+    "jobtypeDescription": "Financial Institutions Technology Other",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FITR",
+    "jobtypeDescription": "Financial Institutions Trans CBS TRI",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FITD",
+    "jobtypeDescription": "Financial Institutions Transaction IDD",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FIWI",
+    "jobtypeDescription": "Financial Institutions Transaction W&I",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/FITP",
+    "jobtypeDescription": "Financial InstitutionsTech Portfolio",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INEN",
+    "jobtypeDescription": "Individuals Additional Enhanced ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INEX",
+    "jobtypeDescription": "Individuals Additional Execution",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INOS",
+    "jobtypeDescription": "Individuals Additional services (OOS)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INCS",
+    "jobtypeDescription": "Individuals Core Broking Service (CBS)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INEM",
+    "jobtypeDescription": "Individuals Expert Insurance Management ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INHV",
+    "jobtypeDescription": "Individuals Healthcheck Conversion",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INHC",
+    "jobtypeDescription": "Individuals Healthchecks",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INOT",
+    "jobtypeDescription": "Individuals Other Sales",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INRE",
+    "jobtypeDescription": "Individuals Recharged Costs",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INTO",
+    "jobtypeDescription": "Individuals Technology (Other)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INTP",
+    "jobtypeDescription": "Individuals Technology (Portfolio Gov)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INTR",
+    "jobtypeDescription": "Individuals Transaction support (CBS TRI",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INTD",
+    "jobtypeDescription": "Individuals Transaction support (IDD)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INWI",
+    "jobtypeDescription": "Individuals Transaction support (W&I)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/INT",
+    "jobtypeDescription": "Internal",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/NON",
+    "jobtypeDescription": "Non Standard Regulated",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/NONU",
+    "jobtypeDescription": "Non Standard Unregulated",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PEEN",
+    "jobtypeDescription": "PE Firms Additional Enhanced",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PEEX",
+    "jobtypeDescription": "PE Firms Additional Execution ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PEOS",
+    "jobtypeDescription": "PE Firms Additional services (OOS)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PECS",
+    "jobtypeDescription": "PE Firms Core Broking Service (CBS)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PEEM",
+    "jobtypeDescription": "PE Firms Expert Insurance Management ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PEHV",
+    "jobtypeDescription": "PE Firms Healthcheck Conversion",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PEHC",
+    "jobtypeDescription": "PE Firms Healthchecks",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PEOT",
+    "jobtypeDescription": "PE Firms Other Sales",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PERE",
+    "jobtypeDescription": "PE Firms Recharged Costs",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PETO",
+    "jobtypeDescription": "PE Firms Technology (Other)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PETP",
+    "jobtypeDescription": "PE Firms Technology (Portfolio Gov)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PETR",
+    "jobtypeDescription": "PE Firms Transaction Support (CBS TRI)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PETD",
+    "jobtypeDescription": "PE Firms Transaction Support (IDD)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PEWI",
+    "jobtypeDescription": "PE Firms Transaction Support (W&I)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFEN",
+    "jobtypeDescription": "Pension Funds Additional Enhanced",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFEX",
+    "jobtypeDescription": "Pension Funds Additional Execution",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFOS",
+    "jobtypeDescription": "Pension Funds Additional Services (OOS)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFCS",
+    "jobtypeDescription": "Pension Funds Core Broking Service (CBS)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFEM",
+    "jobtypeDescription": "Pension Funds EIM",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFHV",
+    "jobtypeDescription": "Pension Funds Healthcheck Conversion",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFHC",
+    "jobtypeDescription": "Pension Funds Healthchecks",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFOT",
+    "jobtypeDescription": "Pension Funds Other Sales",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFRE",
+    "jobtypeDescription": "Pension Funds Recharged Costs",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFTO",
+    "jobtypeDescription": "Pension Funds Technology (Other)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFTP",
+    "jobtypeDescription": "Pension Funds Technology (Portfolio Gov)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFTR",
+    "jobtypeDescription": "Pension Funds Transaction CBS TRI",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFTD",
+    "jobtypeDescription": "Pension Funds Transaction support (IDD)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PFWI",
+    "jobtypeDescription": "Pension Funds Transaction support (W&I)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCEN",
+    "jobtypeDescription": "Portfolio Companies Additional Enhanced ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCEX",
+    "jobtypeDescription": "Portfolio Companies Additional Execution",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCOS",
+    "jobtypeDescription": "Portfolio Companies Additional OOS",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCCS",
+    "jobtypeDescription": "Portfolio Companies Core Broking Service",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCEM",
+    "jobtypeDescription": "Portfolio Companies EIM",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCHV",
+    "jobtypeDescription": "Portfolio Companies H/C Conversion",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCHC",
+    "jobtypeDescription": "Portfolio Companies Healthchecks",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCOT",
+    "jobtypeDescription": "Portfolio Companies Other Sales",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCRE",
+    "jobtypeDescription": "Portfolio Companies Recharged Costs",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCTP",
+    "jobtypeDescription": "Portfolio Companies Tech Portfolio ",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCTO",
+    "jobtypeDescription": "Portfolio Companies Technology (Other)",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCTR",
+    "jobtypeDescription": "Portfolio Companies Transaction CBS TRI",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCTD",
+    "jobtypeDescription": "Portfolio Companies Transaction IDD",
+    "variable_selected": false
+  },
+  {
+    "jobtypeCode": "1/PCWI",
+    "jobtypeDescription": "Portfolio Companies Transaction W&I",
+    "variable_selected": false
+  }
+]

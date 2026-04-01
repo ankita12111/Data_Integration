@@ -1,0 +1,52 @@
+[
+  {
+    "teamCode": "",
+    "teamDescription": "- Blank -",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/ADM",
+    "teamDescription": "Administration",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/CLR",
+    "teamDescription": "Client Relationship",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/OUTB",
+    "teamDescription": "New Business",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/NBM",
+    "teamDescription": "New Business and Marketing",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/TSE",
+    "teamDescription": "Technical Services (CI)",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/TDP",
+    "teamDescription": "Technical Services (DG)",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/MMP",
+    "teamDescription": "Technical Services (RM)",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/CLM",
+    "teamDescription": "Technical Services (SC)",
+    "variable_selected": false
+  },
+  {
+    "teamCode": "1/EXEC",
+    "teamDescription": "Technical Services Support",
+    "variable_selected": false
+  }
+]

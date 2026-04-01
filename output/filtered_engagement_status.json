@@ -1,0 +1,18 @@
+[
+  {
+    "Id": 4,
+    "Name": "On-hold"
+  },
+  {
+    "Id": 3,
+    "Name": "In-house"
+  },
+  {
+    "Id": 2,
+    "Name": "Live"
+  },
+  {
+    "Id": 1,
+    "Name": "Quote"
+  }
+]

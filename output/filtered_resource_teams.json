@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "1/ADM",
+    "Code": "1/ADM",
+    "Name": "Administration"
+  },
+  {
+    "Id": "1/CLR",
+    "Code": "1/CLR",
+    "Name": "Client Relationship"
+  },
+  {
+    "Id": "1/OUTB",
+    "Code": "1/OUTB",
+    "Name": "New Business"
+  },
+  {
+    "Id": "1/NBM",
+    "Code": "1/NBM",
+    "Name": "New Business and Marketing"
+  },
+  {
+    "Id": "1/TSE",
+    "Code": "1/TSE",
+    "Name": "Technical Services (CI)"
+  },
+  {
+    "Id": "1/TDP",
+    "Code": "1/TDP",
+    "Name": "Technical Services (DG)"
+  },
+  {
+    "Id": "1/MMP",
+    "Code": "1/MMP",
+    "Name": "Technical Services (RM)"
+  },
+  {
+    "Id": "1/CLM",
+    "Code": "1/CLM",
+    "Name": "Technical Services (SC)"
+  },
+  {
+    "Id": "1/EXEC",
+    "Code": "1/EXEC",
+    "Name": "Technical Services Support"
+  }
+]

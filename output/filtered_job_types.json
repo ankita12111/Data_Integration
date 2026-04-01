@@ -1,0 +1,452 @@
+[
+  {
+    "Id": "1/CLIE",
+    "Code": "1/CLIE",
+    "Description": "Claims - Claims Initial Evaluation"
+  },
+  {
+    "Id": "1/CLNO",
+    "Code": "1/CLNO",
+    "Description": "Claims - Claims Notification"
+  },
+  {
+    "Id": "1/CLOM",
+    "Code": "1/CLOM",
+    "Description": "Claims - Claims Ongoing Claim Management"
+  },
+  {
+    "Id": "1/COEN",
+    "Code": "1/COEN",
+    "Description": "Corporates Additional Enhanced"
+  },
+  {
+    "Id": "1/COEX",
+    "Code": "1/COEX",
+    "Description": "Corporates Additional Execution "
+  },
+  {
+    "Id": "1/COOS",
+    "Code": "1/COOS",
+    "Description": "Corporates Additional services (OOS)"
+  },
+  {
+    "Id": "1/COCS",
+    "Code": "1/COCS",
+    "Description": "Corporates Core Broking Service (CBS)"
+  },
+  {
+    "Id": "1/COEM",
+    "Code": "1/COEM",
+    "Description": "Corporates Expert Insurance Management"
+  },
+  {
+    "Id": "1/COHV",
+    "Code": "1/COHV",
+    "Description": "Corporates Healthcheck Conversion"
+  },
+  {
+    "Id": "1/COHC",
+    "Code": "1/COHC",
+    "Description": "Corporates Healthchecks"
+  },
+  {
+    "Id": "1/COOT",
+    "Code": "1/COOT",
+    "Description": "Corporates Other Sales"
+  },
+  {
+    "Id": "1/CORE",
+    "Code": "1/CORE",
+    "Description": "Corporates Recharged Costs"
+  },
+  {
+    "Id": "1/COTO",
+    "Code": "1/COTO",
+    "Description": "Corporates Technology (Other)"
+  },
+  {
+    "Id": "1/COTP",
+    "Code": "1/COTP",
+    "Description": "Corporates Technology Portfolio "
+  },
+  {
+    "Id": "1/COTR",
+    "Code": "1/COTR",
+    "Description": "Corporates Transaction Support (CBS TRI)"
+  },
+  {
+    "Id": "1/COTD",
+    "Code": "1/COTD",
+    "Description": "Corporates Transaction Support (IDD)"
+  },
+  {
+    "Id": "1/COWI",
+    "Code": "1/COWI",
+    "Description": "Corporates Transaction Support (W&I)"
+  },
+  {
+    "Id": "1/FIEN",
+    "Code": "1/FIEN",
+    "Description": "Financial Institutions Add'l Enhanced "
+  },
+  {
+    "Id": "1/FIEX",
+    "Code": "1/FIEX",
+    "Description": "Financial Institutions Add'l Execution "
+  },
+  {
+    "Id": "1/FICS",
+    "Code": "1/FICS",
+    "Description": "Financial Institutions Core Broking "
+  },
+  {
+    "Id": "1/FIEM",
+    "Code": "1/FIEM",
+    "Description": "Financial Institutions EIM"
+  },
+  {
+    "Id": "1/FIHV",
+    "Code": "1/FIHV",
+    "Description": "Financial Institutions H/C Conversion"
+  },
+  {
+    "Id": "1/FIHC",
+    "Code": "1/FIHC",
+    "Description": "Financial Institutions Healthchecks"
+  },
+  {
+    "Id": "1/FIOS",
+    "Code": "1/FIOS",
+    "Description": "Financial Institutions OOS"
+  },
+  {
+    "Id": "1/FIOT",
+    "Code": "1/FIOT",
+    "Description": "Financial Institutions Other Sales"
+  },
+  {
+    "Id": "1/FIRE",
+    "Code": "1/FIRE",
+    "Description": "Financial Institutions Recharged Costs"
+  },
+  {
+    "Id": "1/FITO",
+    "Code": "1/FITO",
+    "Description": "Financial Institutions Technology Other"
+  },
+  {
+    "Id": "1/FITR",
+    "Code": "1/FITR",
+    "Description": "Financial Institutions Trans CBS TRI"
+  },
+  {
+    "Id": "1/FITD",
+    "Code": "1/FITD",
+    "Description": "Financial Institutions Transaction IDD"
+  },
+  {
+    "Id": "1/FIWI",
+    "Code": "1/FIWI",
+    "Description": "Financial Institutions Transaction W&I"
+  },
+  {
+    "Id": "1/FITP",
+    "Code": "1/FITP",
+    "Description": "Financial InstitutionsTech Portfolio"
+  },
+  {
+    "Id": "1/INEN",
+    "Code": "1/INEN",
+    "Description": "Individuals Additional Enhanced "
+  },
+  {
+    "Id": "1/INEX",
+    "Code": "1/INEX",
+    "Description": "Individuals Additional Execution"
+  },
+  {
+    "Id": "1/INOS",
+    "Code": "1/INOS",
+    "Description": "Individuals Additional services (OOS)"
+  },
+  {
+    "Id": "1/INCS",
+    "Code": "1/INCS",
+    "Description": "Individuals Core Broking Service (CBS)"
+  },
+  {
+    "Id": "1/INEM",
+    "Code": "1/INEM",
+    "Description": "Individuals Expert Insurance Management "
+  },
+  {
+    "Id": "1/INHV",
+    "Code": "1/INHV",
+    "Description": "Individuals Healthcheck Conversion"
+  },
+  {
+    "Id": "1/INHC",
+    "Code": "1/INHC",
+    "Description": "Individuals Healthchecks"
+  },
+  {
+    "Id": "1/INOT",
+    "Code": "1/INOT",
+    "Description": "Individuals Other Sales"
+  },
+  {
+    "Id": "1/INRE",
+    "Code": "1/INRE",
+    "Description": "Individuals Recharged Costs"
+  },
+  {
+    "Id": "1/INTO",
+    "Code": "1/INTO",
+    "Description": "Individuals Technology (Other)"
+  },
+  {
+    "Id": "1/INTP",
+    "Code": "1/INTP",
+    "Description": "Individuals Technology (Portfolio Gov)"
+  },
+  {
+    "Id": "1/INTR",
+    "Code": "1/INTR",
+    "Description": "Individuals Transaction support (CBS TRI"
+  },
+  {
+    "Id": "1/INTD",
+    "Code": "1/INTD",
+    "Description": "Individuals Transaction support (IDD)"
+  },
+  {
+    "Id": "1/INWI",
+    "Code": "1/INWI",
+    "Description": "Individuals Transaction support (W&I)"
+  },
+  {
+    "Id": "1/INT",
+    "Code": "1/INT",
+    "Description": "Internal"
+  },
+  {
+    "Id": "1/NON",
+    "Code": "1/NON",
+    "Description": "Non Standard Regulated"
+  },
+  {
+    "Id": "1/NONU",
+    "Code": "1/NONU",
+    "Description": "Non Standard Unregulated"
+  },
+  {
+    "Id": "1/PEEN",
+    "Code": "1/PEEN",
+    "Description": "PE Firms Additional Enhanced"
+  },
+  {
+    "Id": "1/PEEX",
+    "Code": "1/PEEX",
+    "Description": "PE Firms Additional Execution "
+  },
+  {
+    "Id": "1/PEOS",
+    "Code": "1/PEOS",
+    "Description": "PE Firms Additional services (OOS)"
+  },
+  {
+    "Id": "1/PECS",
+    "Code": "1/PECS",
+    "Description": "PE Firms Core Broking Service (CBS)"
+  },
+  {
+    "Id": "1/PEEM",
+    "Code": "1/PEEM",
+    "Description": "PE Firms Expert Insurance Management "
+  },
+  {
+    "Id": "1/PEHV",
+    "Code": "1/PEHV",
+    "Description": "PE Firms Healthcheck Conversion"
+  },
+  {
+    "Id": "1/PEHC",
+    "Code": "1/PEHC",
+    "Description": "PE Firms Healthchecks"
+  },
+  {
+    "Id": "1/PEOT",
+    "Code": "1/PEOT",
+    "Description": "PE Firms Other Sales"
+  },
+  {
+    "Id": "1/PERE",
+    "Code": "1/PERE",
+    "Description": "PE Firms Recharged Costs"
+  },
+  {
+    "Id": "1/PETO",
+    "Code": "1/PETO",
+    "Description": "PE Firms Technology (Other)"
+  },
+  {
+    "Id": "1/PETP",
+    "Code": "1/PETP",
+    "Description": "PE Firms Technology (Portfolio Gov)"
+  },
+  {
+    "Id": "1/PETR",
+    "Code": "1/PETR",
+    "Description": "PE Firms Transaction Support (CBS TRI)"
+  },
+  {
+    "Id": "1/PETD",
+    "Code": "1/PETD",
+    "Description": "PE Firms Transaction Support (IDD)"
+  },
+  {
+    "Id": "1/PEWI",
+    "Code": "1/PEWI",
+    "Description": "PE Firms Transaction Support (W&I)"
+  },
+  {
+    "Id": "1/PFEN",
+    "Code": "1/PFEN",
+    "Description": "Pension Funds Additional Enhanced"
+  },
+  {
+    "Id": "1/PFEX",
+    "Code": "1/PFEX",
+    "Description": "Pension Funds Additional Execution"
+  },
+  {
+    "Id": "1/PFOS",
+    "Code": "1/PFOS",
+    "Description": "Pension Funds Additional Services (OOS)"
+  },
+  {
+    "Id": "1/PFCS",
+    "Code": "1/PFCS",
+    "Description": "Pension Funds Core Broking Service (CBS)"
+  },
+  {
+    "Id": "1/PFEM",
+    "Code": "1/PFEM",
+    "Description": "Pension Funds EIM"
+  },
+  {
+    "Id": "1/PFHV",
+    "Code": "1/PFHV",
+    "Description": "Pension Funds Healthcheck Conversion"
+  },
+  {
+    "Id": "1/PFHC",
+    "Code": "1/PFHC",
+    "Description": "Pension Funds Healthchecks"
+  },
+  {
+    "Id": "1/PFOT",
+    "Code": "1/PFOT",
+    "Description": "Pension Funds Other Sales"
+  },
+  {
+    "Id": "1/PFRE",
+    "Code": "1/PFRE",
+    "Description": "Pension Funds Recharged Costs"
+  },
+  {
+    "Id": "1/PFTO",
+    "Code": "1/PFTO",
+    "Description": "Pension Funds Technology (Other)"
+  },
+  {
+    "Id": "1/PFTP",
+    "Code": "1/PFTP",
+    "Description": "Pension Funds Technology (Portfolio Gov)"
+  },
+  {
+    "Id": "1/PFTR",
+    "Code": "1/PFTR",
+    "Description": "Pension Funds Transaction CBS TRI"
+  },
+  {
+    "Id": "1/PFTD",
+    "Code": "1/PFTD",
+    "Description": "Pension Funds Transaction support (IDD)"
+  },
+  {
+    "Id": "1/PFWI",
+    "Code": "1/PFWI",
+    "Description": "Pension Funds Transaction support (W&I)"
+  },
+  {
+    "Id": "1/PCEN",
+    "Code": "1/PCEN",
+    "Description": "Portfolio Companies Additional Enhanced "
+  },
+  {
+    "Id": "1/PCEX",
+    "Code": "1/PCEX",
+    "Description": "Portfolio Companies Additional Execution"
+  },
+  {
+    "Id": "1/PCOS",
+    "Code": "1/PCOS",
+    "Description": "Portfolio Companies Additional OOS"
+  },
+  {
+    "Id": "1/PCCS",
+    "Code": "1/PCCS",
+    "Description": "Portfolio Companies Core Broking Service"
+  },
+  {
+    "Id": "1/PCEM",
+    "Code": "1/PCEM",
+    "Description": "Portfolio Companies EIM"
+  },
+  {
+    "Id": "1/PCHV",
+    "Code": "1/PCHV",
+    "Description": "Portfolio Companies H/C Conversion"
+  },
+  {
+    "Id": "1/PCHC",
+    "Code": "1/PCHC",
+    "Description": "Portfolio Companies Healthchecks"
+  },
+  {
+    "Id": "1/PCOT",
+    "Code": "1/PCOT",
+    "Description": "Portfolio Companies Other Sales"
+  },
+  {
+    "Id": "1/PCRE",
+    "Code": "1/PCRE",
+    "Description": "Portfolio Companies Recharged Costs"
+  },
+  {
+    "Id": "1/PCTP",
+    "Code": "1/PCTP",
+    "Description": "Portfolio Companies Tech Portfolio "
+  },
+  {
+    "Id": "1/PCTO",
+    "Code": "1/PCTO",
+    "Description": "Portfolio Companies Technology (Other)"
+  },
+  {
+    "Id": "1/PCTR",
+    "Code": "1/PCTR",
+    "Description": "Portfolio Companies Transaction CBS TRI"
+  },
+  {
+    "Id": "1/PCTD",
+    "Code": "1/PCTD",
+    "Description": "Portfolio Companies Transaction IDD"
+  },
+  {
+    "Id": "1/PCWI",
+    "Code": "1/PCWI",
+    "Description": "Portfolio Companies Transaction W&I"
+  }
+]
